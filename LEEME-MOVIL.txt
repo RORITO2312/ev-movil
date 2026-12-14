@@ -1,0 +1,11 @@
+E.V. MÓVIL (app web instalable, PWA) - interfaz de ev-assistant de Ouru77 (MIT, ver LICENSE-Ouru77.txt)
+
+PUBLICAR (una vez, GitHub Pages):
+ 1. Repositorio NUEVO y PÚBLICO en GitHub (ej. ev-movil). No hay claves en estos archivos.
+ 2. Subir TODO el contenido de esta carpeta a la raíz del repositorio.
+ 3. Settings > Pages > Source: "Deploy from a branch" > main / (root) > Save.
+ 4. En ~1-2 min: https://TU-USUARIO.github.io/ev-movil/
+
+INSTALAR EN EL TELÉFONO: abrir esa dirección en Chrome > menú ⋮ > "Instalar app" (o "Añadir a pantalla de inicio").
+Primer uso: engranaje ⚙ > pegar clave de Gemini. Tocar el círculo para activar el micrófono.
+Las claves y la memoria quedan solo en el navegador de ese teléfono.
